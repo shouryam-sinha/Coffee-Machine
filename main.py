@@ -34,7 +34,7 @@ def report():
     print(f"Coffee: {Remaining_coffee}")
 
 
-
+#hsjhd
 
 
 Remaining_water = resources["water"]
